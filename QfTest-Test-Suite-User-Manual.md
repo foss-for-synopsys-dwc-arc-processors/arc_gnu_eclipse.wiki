@@ -121,8 +121,9 @@ location, so the available values are the names of files in this directory
 + **template** - for EMSK there are "Hello World" and empty templates
   available. You can choose the template to be tested by setting **template**
 equal to *hello* or *empty*. If left blank, both templates will be used
-(for unknown reasons if left this field blank some tests are failed, so it
-needs to be field now). 
+(if this field is left blank then some tests fail, because memory_error
+appears before main and exit when debugging, it happens for unknown reasons),
+so a template field needs to be filled now. 
 + **mcpu** - mcpu flag to be passed to compiler. For ARC 600 there is only one
   mcpu value: `arc600`, for ARC 700 - `arc700`. For ARC EM values are: `em`,
 `arcem`, `em4`, `em4_dmips`, `em4_fpus` and `em4_fpuda`, for ARC HS: `hs`,
