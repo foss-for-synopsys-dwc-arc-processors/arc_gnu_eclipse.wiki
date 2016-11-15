@@ -278,11 +278,32 @@ If it is not possible or not desirable to change permissions for this directory
 then serial port connection must be disable in Eclipse debugger configuration
 window.
 
-Another problem that might happen is necessary permissions to open UART device.
-For example on Ubuntu 14.04 only root and members of `dialout` group can use
-/dev/ttyUSB1 (typical UART port for boards based on FT2232 chip). Thus to use
-connect to those port user must be made member of `dialout` group. Command to
-do this:
+If it is required to connect to UART of a development system, then another
+problem that might happen is permissions to open UART device.  For example on
+Ubuntu 14.04 only root and members of `dialout` group can use /dev/ttyUSB1
+(typical UART port for boards based on FT2232 chip). Thus to use connect to
+those port user must be made member of `dialout` group. Command to do this:
+
+    $ sudo usermod -a -G dialout `whoami`
+
+If OpenOCD is used, then it is required to set up proper permissions for
+devices to allow OpenOCD to connect to those devices. Create file
+`/etc/udev/rules.d/99-ftdi.rules` with the following contents:
+
+    # allow users to claim the device
+    # Digilent HS1 and similiar products
+    SUBSYSTEM=="usb", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6010", MODE="0664", GROUP="plugdev"
+    # Digilent HS2
+    SUBSYSTEM=="usb", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6014", MODE="0664", GROUP="plugdev"
+
+Then add yourself to `plugdev` group:
 
     $ sudo usermod -a -G plugdev `whoami`
+
+Then restart udev and relogin to system, so changes will take effect.
+
+    $ sudo udevadm control --reload-rules
+    # Disconnect JTAG cable from host, then connect again.
+
+Even better is to reboot the system.
 
