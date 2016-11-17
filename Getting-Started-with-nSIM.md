@@ -37,6 +37,15 @@ The resulting Hello World project created in Eclipse is:
 
 ### Building the project
 
+> Simple "Hello world" application may be too big to fit into ICCM of a typical
+> ARC core, because `printf()` function pulls in a lot of infrastructure which
+> is usually not present in embedded applications. For demonstration purposes it
+> is recommended to use TCF templates with an external memory instead of CCM.
+> Otherwise there would be a warning from the linker during application build
+> and application may not run correctly on nSIM. So, to run "Hello world"
+> example it is not recommended to use any of `em4*`, `em5*`, `em9*`, or `hs34*`
+> templates.
+
 1. Right click on the _Hello World project_ and select **Build Project** from the pop-up menu
 
     ![Building a Project](images/building/building_a_project.png)
