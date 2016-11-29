@@ -9,7 +9,7 @@ using the ARC GNU toolchain for bare metal applications (elf32).
 
 The ARC GNU IDE provides support for the following functionality:
 
-* Support for Windows 7, Ubuntu Linux 14.04 LTS and RedHat Enterprise Linux 6
+* Support for Windows 7, Windows 10, Ubuntu Linux 14.04 LTS and RedHat Enterprise Linux 6
 Development Host Systems
 * Support for the ARC EM, ARC HS, ARC 600 and ARC 700 Processors
 * Support for little and big endian configurations
