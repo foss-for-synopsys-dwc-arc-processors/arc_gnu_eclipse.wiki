@@ -78,8 +78,7 @@ the down arrow next to the bug icon:
 2. Double click on the **ARC C/C++ Application**  or click on the top left icon
 to create a new debug configuration for the project:
 
-    ![ARC Embedded Debug Configurations]
-    (images/debugging/arc_debug_configurations.png)
+    ![ARC Embedded Debug Configurations](images/debugging/arc_debug_configurations.png)
 
     _ARC Embedded Debug Configurations_
 
@@ -92,8 +91,7 @@ project name followed by "Debug").
 
 4. Click the **Debugger** tab and select **Gdbserver Settings** page.
 
-    ![Default values in the Debugger tab for JTAG via OpenOCD]
-    (images/debugging/debugger_tab_default.jpg)
+    ![Default values in the Debugger tab for JTAG via OpenOCD](images/debugging/debugger_tab_default.jpg)
 
     _Default values in the Debugger tab for JTAG via OpenOCD_
 

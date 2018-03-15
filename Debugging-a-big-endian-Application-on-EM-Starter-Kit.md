@@ -12,8 +12,7 @@ will provide it on request.
 
 2. On the EM Starter Kit, close jumper J8 as shown in images below:
 
-    ![J8 Jumper in factory default position]
-    (images/big_endian/j8_jumper_default.jpg)
+    ![J8 Jumper in factory default position](images/big_endian/j8_jumper_default.jpg)
 
     _J8 Jumper in factory default position_
 
@@ -27,15 +26,13 @@ will provide it on request.
 
 4. Open the "Adept" utility
 
-    ![Adept Utility before Initializing Chain]
-    (images/big_endian/adept_before_init_chain.png)
+    ![Adept Utility before Initializing Chain](images/big_endian/adept_before_init_chain.png)
 
     _Adept Utility before Initializing Chain_
 
 5. Press "Initialize chain". There should be only one device in a chain: XC6SLX45.
 
-    ![XC6SLX45 Device shown after Initialization]
-    (images/big_endian/adept_shows_device.png)
+    ![XC6SLX45 Device shown after Initialization](images/big_endian/adept_shows_device.png)
 
     _XC6SLX45 Device shown after Initialization_
 

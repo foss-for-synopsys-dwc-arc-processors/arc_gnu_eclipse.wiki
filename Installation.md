@@ -37,8 +37,7 @@ Installer already contains all of the necessary components.
 ARC GNU IDE should be installed in the path no longer than 50 characters and
 cannot contain white spaces.
 
-![Run ARC_GNU_IDE_1.1.0_win_install.exe]
-(images/install/run_arc_gnu_1.1.0_win_install.exe.png)
+![Run ARC_GNU_IDE_1.1.0_win_install.exe](images/install/run_arc_gnu_1.1.0_win_install.exe.png)
 
 _Run arc_gnu_2015.06_ide_win_install.exe_
 
@@ -76,18 +75,15 @@ User can get this plug-in from website URL
 this is an archived version of the GNU ARC Eclipse plug-in update site, the
 file name is arc_gnu_<version>_ide_plugins.zip
 
-![Components of ARC_GNU_IDE_plugins.zip]
-(images/install/components_of_arc_gnu_plugins_zip.png)
+![Components of ARC_GNU_IDE_plugins.zip](images/install/components_of_arc_gnu_plugins_zip.png)
 
 _Components of arc_gnu_ide_plugins.zip_
 
-![Components of arc_gnu_plugins.zip/features]
-(images/install/components_of_arc_gnu_plugins_zip_features.png)
+![Components of arc_gnu_plugins.zip/features](images/install/components_of_arc_gnu_plugins_zip_features.png)
 
 _Components of arc_gnu_ide_plugins.zip features_
 
-![Components of arc_gnu_plugins.zip plugins]
-(images/install/components_of_arc_gnu_plugins_zip_plugins.png)
+![Components of arc_gnu_plugins.zip plugins](images/install/components_of_arc_gnu_plugins_zip_plugins.png)
 
 _Components of arc_gnu_ide_plugins.zip plugins_
 
@@ -102,24 +98,21 @@ In Eclipse go to "Help", then "Install new Software",
 press "Add" button to the right of "Work with" combo box and add new software
 repository http://download.eclipse.org/tm/updates/3.7:
 
-![Adding new repository]
-(images/install/adding_new_repository.png)
+![Adding new repository](images/install/adding_new_repository.png)
 
 _Adding new repository_
 
 Select this repository under "Work with" and install "Target Management
 Terminal (Deprecated)" plugin from "TM Terminal and RSE 3.7 Main Features" group.
 
-![Installation of Eclipse terminal plugin]
-(images/install/installation_of_eclipse_terminal_plugin.png)
+![Installation of Eclipse terminal plugin](images/install/installation_of_eclipse_terminal_plugin.png)
 
 _Installation of Eclipse terminal plugin_
 
 ##### For more recent versions:
 Install "TM Terminal" plugin from Mars repository.
 
-![Installation of TM Terminal in Eclipse]
-(/images/install/installation_of_tm_terminal.png)
+![Installation of TM Terminal in Eclipse](/images/install/installation_of_tm_terminal.png)
 _Installation of TM Terminal in Eclipse_
 
 After downloading arc_gnu_ide_plugins.zip successfully, user also can install it
@@ -127,28 +120,23 @@ from local by pointing Eclipse to it: `Eclipse -> Install New Software -> Add ->
 Archive ->` select arc_gnu_ide_plugins.zip file. Unzip this archived folder, there
 will be six components in it.
 
-![Install from local PC]
-(images/install/install_from_local_pc.png)
+![Install from local PC](images/install/install_from_local_pc.png)
 
 _Install from local PC_
 
-![Check GNU ARC C++ Development Support]
-(images/install/check_gnu_arc_c++_development_support.png)
+![Check GNU ARC C++ Development Support](images/install/check_gnu_arc_c++_development_support.png)
 
 _Check GNU ARC C++ Development Support_
 
-![Get copyright by clicking "more"]
-(images/install/get_copyright_by_clicking_more.png)
+![Get copyright by clicking "more"](images/install/get_copyright_by_clicking_more.png)
 
 _Get copyright by clicking "more"_
 
-![Get General Information by clicking "more"]
-(images/install/get_general_information_by_clicking_more.png)
+![Get General Information by clicking "more"](images/install/get_general_information_by_clicking_more.png)
 
 _Get General Information by clicking "more"_
 
-![Get License Agreement by clicking "more"]
-(images/install/get_license_agreement_by_clicking_more.png)
+![Get License Agreement by clicking "more"](images/install/get_license_agreement_by_clicking_more.png)
 
 _Get License Agreement by clicking "more"_
 
@@ -156,18 +144,15 @@ _Get License Agreement by clicking "more"_
 
 _10 Install Details_
 
-![Accept the terms of license agreement]
-(images/install/accept_the_terms_of_license_agreement.png)
+![Accept the terms of license agreement](images/install/accept_the_terms_of_license_agreement.png)
 
 _Accept the terms of license agreement_
 
-![Install ARC GNU IDE Plugin]
-(images/install/install_arc_gnu_ide_plugin.png)
+![Install ARC GNU IDE Plugin](images/install/install_arc_gnu_ide_plugin.png)
 
 _Install ARC GNU IDE Plugin_
 
-![Warning about this plugins installation]
-(images/install/warning_about_this_plugin_installation.png)
+![Warning about this plugins installation](images/install/warning_about_this_plugin_installation.png)
 
 _Warning about this plugins installation_
 
@@ -185,8 +170,7 @@ _Plug-in in Eclipse IDE_
 
 Click the "ARC" icon; user will get detailed plug-in features information.
 
-![About Eclipse ELF32 Plug-in Features]
-(images/install/about_eclipse_elf32_plug-in_features.png)
+![About Eclipse ELF32 Plug-in Features](images/install/about_eclipse_elf32_plug-in_features.png)
 
 _About Eclipse ELF32 Plug-in Features_
 
@@ -208,48 +192,39 @@ To update the existing plugin, as shown in the figure below, and
 the version of this current plugin is for example "1.1.0.201402280630",
 follow same instructrions as plugin installation.
 
-![ARC GNU plugin Features]
-(images/install/arc_gnu_plugin_features.png)
+![ARC GNU plugin Features](images/install/arc_gnu_plugin_features.png)
 
 _ARC GNU plugin Features_
 
-![Current ARC GNU IDE plugin]
-(images/install/current_arc_gnu_ide_plugin.png)
+![Current ARC GNU IDE plugin](images/install/current_arc_gnu_ide_plugin.png)
 
 _Current ARC GNU IDE plugin_
 
-![Installation of latest plugin]
-(images/install/installation_of_latest_plugin.png)
+![Installation of latest plugin](images/install/installation_of_latest_plugin.png)
 
 _Installation of latest plugin_
 
-![Updated ARC GNU IDE plugin]
-(images/install/updated_arc_gnu_ide_plugin.png)
+![Updated ARC GNU IDE plugin](images/install/updated_arc_gnu_ide_plugin.png)
 
 _Updated ARC GNU IDE plugin_
 
-![General Information of the latest plugin]
-(images/install/general_information_of_the_latest_plugin.png)
+![General Information of the latest plugin](images/install/general_information_of_the_latest_plugin.png)
 
 _General Information of the latest plugin_
 
-![Installed details of the latest plugin]
-(images/install/installed_details_of_the_latest_plugin.png)
+![Installed details of the latest plugin](images/install/installed_details_of_the_latest_plugin.png)
 
 _Installed details of the latest plugin_
 
-![Upate exiting plugins successfully]
-(images/install/update_existing_plugins_sucessfully.png)
+![Upate exiting plugins successfully](images/install/update_existing_plugins_sucessfully.png)
 
 _Upate exiting plugins successfully_
 
-![Updated ARC GNU plugin Features]
-(images/install/updated_arc_gnu_plugin_features.png)
+![Updated ARC GNU plugin Features](images/install/updated_arc_gnu_plugin_features.png)
 
 _Updated ARC GNU plugin Features_
 
-![Updated ARC GNU plugin Plug-ins]
-(images/install/updated_arc_gnu_plugin_plug-ins.png)
+![Updated ARC GNU plugin Plug-ins](images/install/updated_arc_gnu_plugin_plug-ins.png)
 
 _Updated ARC GNU plugin Plug-ins_
 
