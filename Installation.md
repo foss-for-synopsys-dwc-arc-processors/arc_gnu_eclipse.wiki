@@ -1,16 +1,16 @@
 Table of Contents
 -----------------
 
-* [Prerequisites](#1-prerequisites)
-* [Using installer for Windows](#2-using-installer-for-windows)
-* [Manual installation on Linux and Windows](#3-manual-installation-on-linux-and-windows)
-  * [Downloading latest plugins](#31-downloading-latest-plugins)
-  * [Installing into Eclipse](#32-installing-into-eclipse)
-* [Updating existing plugin](#4-updating-existing-plugin)
-* [Installing plugin on Linux host](#5-installing-plugin-on-linux-host)
+* [Prerequisites](#prerequisites)
+* [Using installer for Windows](#using-installer-for-windows)
+* [Manual installation on Linux and Windows](#manual-installation-on-linux-and-windows)
+  * [Downloading latest plugins](#downloading-latest-plugins)
+  * [Installing into Eclipse](#installing-into-eclipse)
+* [Updating existing plugin](#updating-existing-plugin)
+* [Installing plugin on Linux host](#installing-plugin-on-linux-host)
 
-1. Prerequisites
-----------------
+Prerequisites
+-------------
 
 ARC GNU plugins for Eclipse have following requirements to the system:
 * OS: RHEL 6 or Windows 7
@@ -26,8 +26,8 @@ Windows versions, to overcome this limitation.
 > Msys on Windows hosts. For ARC plugins for Eclipse to work properly it is
 > required that Msys is not present in PATH environment variable.
 
-2. Using installer for Windows
-------------------------------
+Using installer for Windows
+---------------------------
 
 Windows users are advised to use our Windows installer for Eclipse for GNU
 Toolchain for IDE, that can be downloaded from this [releases
@@ -58,8 +58,8 @@ _Choose installer paths_
 _Installation Completed_
 
 
-3. Manual installation on Linux and Windows
--------------------------------------------
+Manual installation on Linux and Windows
+----------------------------------------
 
 To install Eclipse IDE for GNU Toolchain for ARC manually:
 
@@ -68,7 +68,7 @@ To install Eclipse IDE for GNU Toolchain for ARC manually:
 2. [Install ARC plugins into Eclipse](#32-installing-into-eclipse)
 
 
-### 3.1 Downloading latest plugins ###
+### Downloading latest plugins ###
 
 User can get this plug-in from website URL
 <https://github.com/foss-for-synopsys-dwc-arc-processors/toolchain/releases/>,
@@ -88,7 +88,7 @@ _Components of arc_gnu_ide_plugins.zip features_
 _Components of arc_gnu_ide_plugins.zip plugins_
 
 
-### 3.2 Installing into Eclipse ###
+### Installing into Eclipse ###
 
 To run ARC plugins for Eclipse, it is required to have Target Terminal plugin
 installed in Eclipse. 
@@ -185,8 +185,8 @@ _ARC GNU plugin Plug-ins_
 _ARC GNU plugin Features_
 
 
-4. Updating existing plugin
----------------------------
+Updating existing plugin
+------------------------
 
 To update the existing plugin, as shown in the figure below, and
 the version of this current plugin is for example "1.1.0.201402280630",
@@ -229,8 +229,8 @@ _Updated ARC GNU plugin Features_
 _Updated ARC GNU plugin Plug-ins_
 
 
-5. Installing plugin on Linux host
-----------------------------------
+Installing plugin on Linux host
+-------------------------------
 
 If you plan to connect to UART port on target board with RxTx plugin controlled
 by IDE you need to change permissions of directory /var/lock in your system.
