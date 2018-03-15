@@ -68,12 +68,12 @@ definitions section test-suite parameters are listed. Required fields are
   - **gdbServer**: *openocd* or *ashling*;
   - **core**. Here is a table of available cores:
 
-    emsk1.1 | emsk2.2 | axs101   | axs103
-    -----   | ----    | -----    | -----
-    em4     | em7d    | arc600#1 | hs36
-    em6     | em9d    | arc600#2 |
-            | em11d   | em6      |
-            |         | arc700   |
+    | emsk1.1 | emsk2.2 | axs101   | axs103 |
+    | ------- | ------- | -------- | ------ |
+    | em4     | em7d    | arc600#1 | hs36   |
+    | em6     | em9d    | arc600#2 |        |
+    |         | em11d   | em6      |        |
+    |         |         | arc700   |        |
 
 + **eclipsedir**  - directory with the eclipse that will be tested;
 + **workspace** - workspace for eclipse to use for test projects.
