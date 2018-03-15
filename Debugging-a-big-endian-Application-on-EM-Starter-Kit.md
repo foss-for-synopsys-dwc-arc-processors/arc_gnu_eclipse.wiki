@@ -1,3 +1,5 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/debugging-a-big-endian-application-on-em-sk.html
 
 > Note: this page was written for ARC EM Starter Kit 1.0. It is mostly applicable
 > to later versions of ARC EM Starter Kit, but there are some minor differences.

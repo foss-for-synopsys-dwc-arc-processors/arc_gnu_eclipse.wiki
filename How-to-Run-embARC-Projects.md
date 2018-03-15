@@ -1,3 +1,6 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/how-to-run-embarc-project.html
+
 ## Generating IDE projects and documentation
 
 > In embARC releases both IDE projects and documentation are already generated,

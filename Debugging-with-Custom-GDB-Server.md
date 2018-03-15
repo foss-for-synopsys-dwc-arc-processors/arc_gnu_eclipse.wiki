@@ -1,3 +1,5 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/debugging-with-custom-gdb-server.html
 
 It is expected here that you have already built your application and created a
  debug configuration for it. About how to do it you can read on the following

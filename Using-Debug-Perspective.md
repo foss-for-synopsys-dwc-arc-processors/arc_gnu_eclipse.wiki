@@ -1,3 +1,5 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/using-debug-perspective.html
 
 The **Debug** perspective provides an integrated debug environment with
 individual windows to display various debugging data such as the debug stack,

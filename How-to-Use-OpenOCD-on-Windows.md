@@ -1,3 +1,5 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/how-to-use-openocd-on-windows.html
 
 ## Replacing a driver
 

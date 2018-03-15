@@ -1,3 +1,5 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/arc-project-templates.html
 
 There are several ARC projects types available in the C project dialog:
 **ARC Cross ELF32 Target Application**, **ARC Cross ELF32 Target Static

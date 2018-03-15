@@ -1,3 +1,6 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/building-linux-uclibc-applications.html
+
 The C Project dialog has five ARC project types on Linux:  ARC Cross ELF32
 Target Application, ARC Cross ELF32 Target Static Library,   ARC Cross uClibc
 Target Application, ARC Cross uClibc Target Shared Library and ARC Cross uClibc

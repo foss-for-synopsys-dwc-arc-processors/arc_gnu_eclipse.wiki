@@ -1,3 +1,6 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/building-user-guide.html
+
 ## Project Build Settings
 
 To see your project build settings, right click on your project and select

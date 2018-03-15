@@ -1,3 +1,6 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/getting-started-with-nsim.html
+
 ### Creating a C project
 
 1. Select **File >New >C Project**

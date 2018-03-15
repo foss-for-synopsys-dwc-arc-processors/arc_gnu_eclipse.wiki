@@ -1,3 +1,6 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/creating-a-debug-configuration.html
+
 ## Creating a new debug configuration
 
 Once the C Project is successfully compiled by ARC GCC, you can debug the

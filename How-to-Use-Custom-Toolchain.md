@@ -1,3 +1,6 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/how-to-use-custom-toolchain.html
+
 You might want to use an external toolchain (for example, built for a
 particular CPU configuration) instead of the one shipped with the IDE
 installer. Currently there is only one way this can be done: external toolchain

@@ -1,3 +1,6 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/getting-started-with-em-starter-kit.html
+
 Creating Hello World project for ARC EM Starter Kit
 ------------------------
 

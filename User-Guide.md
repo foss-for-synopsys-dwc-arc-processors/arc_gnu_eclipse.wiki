@@ -1,3 +1,6 @@
+> ARC GNU IDE documentation has been moved to
+> https://embarc.org/toolchain/ide/index.html
+
 ## Creating and building an application
 
 * [Project templates](ARC-Project-Templates)
